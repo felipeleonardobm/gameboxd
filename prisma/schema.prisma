@@ -1,0 +1,4 @@
+datasource db {
+  provider = "postgresql"
+  schemas  = ["game_catalog", "game_journal", "identity_access"]
+}

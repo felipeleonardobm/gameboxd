@@ -20,7 +20,9 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
+    "dotenv": "^17.4.2",
     "jest": "^30.0.0",
+    "prisma": "^7.10.1",
     "typescript": "~5.9.0"
   }
 }

@@ -1,0 +1,7 @@
+BEGIN;
+
+CREATE SCHEMA IF NOT EXISTS "game_catalog";
+CREATE SCHEMA IF NOT EXISTS "game_journal";
+CREATE SCHEMA IF NOT EXISTS "identity_access";
+
+COMMIT;
