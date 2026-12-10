@@ -1,0 +1,24 @@
+openapi: 3.0.3
+info:
+  title: Gameboxd API
+  version: 0.1.0
+servers:
+  - url: /api/v1
+paths:
+  /health:
+    get:
+      operationId: getHealth
+      summary: Verifica se a aplicação responde
+      security: []
+      responses:
+        '200':
+          description: Aplicação em execução
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status:
+                    type: string
+                    enum: [ok]
